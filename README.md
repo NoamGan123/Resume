@@ -34,6 +34,7 @@ Designed to showcase my background as a Computer Science student with interests 
 - Responsive Design
 - Git & GitHub
 - GitHub Pages
+- ChatGPT's project
 
 ---
 
